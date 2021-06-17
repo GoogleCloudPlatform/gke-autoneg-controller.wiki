@@ -1,4 +1,4 @@
-#Preparing a release
+# Preparing a release
 
 1. Bump version number (format: x.x.x) in main.go and README.md.
 1. `make autoneg-manifests`, and replace the Google header in `deploy/autoneg.yaml`
