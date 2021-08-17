@@ -1,7 +1,7 @@
 # Preparing a release
 
-1. Bump version number in main.go (format: x.x.x), and in README.md (format: **v**x.x.x).
-1. Run `VERSION=vx.x.x make autoneg-manifests`, and replace the Google header in `deploy/autoneg.yaml`
+1. Bump version number in main.go (format: x.x.x), and in README.md and deploy/autoneg.yaml (format: **v**x.x.x).
+1. If there are changes in the generated manifests, run `VERSION=vx.x.x make autoneg-manifests`, and replace the Google header in `deploy/autoneg.yaml`
 1. Commit locally
 1. Create local release tag (`git tag vx.x.x -m "Version vx.x.x"`)
 1. Push release tag (`git push vx.x.x origin`) which will build and push a release image
